@@ -106,6 +106,7 @@ function createWindow() {
 }
 
 app.whenReady().then(() => {
+  if (process.platform === 'linux') app.setName('Scherzo');
   protocol.handle('media', async (request) => {
     let filePath: string;
     try {

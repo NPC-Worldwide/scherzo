@@ -54,6 +54,7 @@
       "dist/**/*",
       "resources/**/*",
       "assets/**/*",
+      "scherzo.png",
       "package.json"
     ],
     "mac": {
